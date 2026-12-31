@@ -19,12 +19,18 @@ import time
 my_time = int(input("Enter the countdown  time in the seconds: "))
 second_timer = int(input("Enter the countdown  time in the seconds for the second timer: "))
 
-for i in reversed(range(my_time, 0, -1)):
-    print(i)
-    time.sleep(1)
-print("Time's up!")
+# for i in reversed(range(my_time, 0, -1)):
+#     print(i)
+#     time.sleep(1)
+# print("Time's up!")
 
-for i in (range(second_timer, 0, -1)):
-    print(i)
+# for i in reversed(range(second_timer, 0, -1)):
+#     print(i)
+#     time.sleep(1)
+# print("Time's up!")
+
+for x in range(my_time ,0, -1):
+    seconds_timer = x %  60
+    print(f"{seconds_timer} seconds")
     time.sleep(1)
-print("Time's up!")
+    print("Time's up!")
