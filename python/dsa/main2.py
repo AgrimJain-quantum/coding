@@ -178,3 +178,6 @@ print(f"Principal: {principle}, Rate: {rate}, Time: {time}")
 total = principle * (1 + rate / 100) ** time
 print(f"Total amount after {time} years: {total:.2f}")
 
+
+
+
