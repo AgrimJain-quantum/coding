@@ -16,4 +16,9 @@
 # timer
 
 import time 
+my_time = int(input("Enter the countdown  time in the seconds: "))
 
+for i in reversed(range(my_time, 0, -1)):
+    print(i)
+    time.sleep(1)
+print("Time's up!")
