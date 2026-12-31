@@ -6,4 +6,7 @@ for x in reversed(range(10, 0, -1)):
     print(x)
 print("done")
 
-
+for f in range(1, 11):
+    if == 5:
+        continue
+    print(f)
