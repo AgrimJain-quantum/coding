@@ -189,13 +189,11 @@ print(skeys)
 rkeys = random.sample(list(states),1)
 print(rkeys)
 
+n = random.randint(1,6)
+print(n)
 
-
-
-
-
-
-
+options = random.choice(["rock", "paper", "scissors"])
+print(options)
 
 
 
