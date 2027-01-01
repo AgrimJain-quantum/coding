@@ -171,17 +171,34 @@
 
 # more on dictionaries
 
+import random
+states = {
+    "uttar pradesh" : "lucknow",
+    "maharashtra" : "mumbai",
+    "karnataka" : "bangalore",
+    "tamil nadu" : "chennai",
+    "west bengal" : "kolkata",
+    "rajasthan" : "jaipur",
+    "gujarat" : "ahmedabad",
+    "bihar" : "patna",
+} 
 
-# states = {
-#     "uttar pradesh" : "lucknow",
-#     "maharashtra" : "mumbai",
-#     "karnataka" : "bangalore",
-#     "tamil nadu" : "chennai",
-#     "west bengal" : "kolkata",
-#     "rajasthan" : "jaipur",
-#     "gujarat" : "ahmedabad",
-#     "bihar" : "patna",
-# } 
+skeys = random.sample(list(states.keys()), len(states))
+print(skeys)
+
+rkeys = random.sample(list(states),1)
+print(rkeys)
+
+
+
+
+
+
+
+
+
+
+
 # print(dir(states))
 # print(states.keys())
 # print()
@@ -204,15 +221,14 @@
 # print(states)
 # states.clear()
 # print(states)
-import random
-random.seed(10)
-print(random.random())
+# import random
+# random.seed(10)
+# print(random.random())
 
-x = random.randint(1, 100)
-print(x)
+# x = random.randint(1, 100)
+# print(x)
 
-
-
+# y = random.choice(list(states.keys()))
 
 
 # print(states)
