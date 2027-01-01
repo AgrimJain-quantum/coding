@@ -57,29 +57,65 @@
 # types of collections in python
 # 1 list = mutalable , 
 
-fruits = ["apple", "banana", "cherry", "kiwi", "mango", "orange", "strawberry"]
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango", "orange", "strawberry"]
 # for fruit in fruits:
 #     print(fruit)
 # print(dir(fruits))
 # print(help(fruits))
 # print("kiwi2" in fruits)
 
-
-
-
-fruits.append("kiwi2")
-fruits.insert(8, "pineapple")
-fruits.remove("banana")
-fruits.pop(0)
-print(len(fruits))
-
-
-
-print(fruits)
-
+# print(fruits[1:5])
+# print(fruits[-1:-2])
+# fruits.insert(2, "avacado")
+# print(len(fruits))
+# print(fruits)
 
 # 2 tuple = immutable,
-# 3 set = unordered collection of unique elements, 
+
+# questions = ("q1", "q2", "q3", "q4", "q5")
+# print(len(questions))
+# questions.count("q1")
+# questions.index("q3")
+# print(questions)
+
+
+# 3 set = unordered collection of unique elements, BUT ADD/ REMOVE OK, NO DUPLICATES
+# wasd = {"a", "b", "c", "d", "e", "f", "g"}
+# print(len(wasd))
+# # clear = wasd.clear()
+# # print(clear)
+# wasd.add("x")
+# print(wasd)
+# wasd.remove("a")
+# wasd.pop()
+
+# print(wasd)
+
 # 4 dictionary = key value pairs
+# cars = {
+#     "brand" : "ford",
+#     "model" : "ecosport",
+#     "engine style " : "v4 enline"    
+# }
+
+# print(cars["brand"])
+
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+ }
+
+x = car.keys()
+
+print(x) #before the change
+
+car["color"] = "white"
+
+print(x) #after the change
     
-    
+y = car.items()
+print(y)
+car["year"] = 2020
+print(y)
+
