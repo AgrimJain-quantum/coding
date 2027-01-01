@@ -98,24 +98,27 @@
 #     "engine style " : "v4 enline"    
 # }
 
-# print(cars["brand"])
+# print(cars["brand"]) # Access the value for the "brand" key
 
-car = {
+car = { # Create a dictionary of key-value pairs
 "brand": "Ford",
 "model": "Mustang",
 "year": 1964
  }
 
-x = car.keys()
+x = car.keys() # A live view of the dictionary's keys
 
 print(x) #before the change
 
-car["color"] = "white"
+car["color"] = "white" # Add a key; the keys view updates automatically
 
 print(x) #after the change
     
-y = car.items()
-print(y)
-car["year"] = 2020
-print(y)
+y = car.items() # A live view of the dictionary's key-value pairs
+print(y) # Show the items before changing the year
+car["year"] = 2020 # Change the existing year value
+print(y) # The items view reflects the new value
+
+car.update({"year" : "out of production"}) # Update the year using update()
+print(y) # The same live view reflects this change
 
