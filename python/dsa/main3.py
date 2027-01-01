@@ -125,22 +125,39 @@
 # shopping cart program 
 
 
-items = [ ]
-prices = [ ]
-total = 0
+# items = [ ]
+# prices = [ ]
+# total = 0
 
-while True:
-    item = input("enter the food item (or 'q' to quit the task) :")
-    if item.lower() == "q":
-        break
-    else:
-        price = float(input(f"enter the price of {item}:  $ "))
-        items.append(item)
-        prices.append(price)
-        total += price
-print("----- your shoppping cart -----")
-for item, price in zip(items, prices):
-    print(item , end = f" : ${price:.2f}\n")
+# while True:
+#     item = input("enter the food item (or 'q' to quit the task) :")
+#     if item.lower() == "q":
+#         break
+#     else:
+#         price = float(input(f"enter the price of {item}:  $ "))
+#         items.append(item)
+#         prices.append(price)
+#         total += price
+# print("----- your shoppping cart -----")
+# for item, price in zip(items, prices):
+#     print(item , end = f" : ${price:.2f}\n")
     
-print(f"total price : ${total:.2f}")        
+# print(f"total price : ${total:.2f}")        
 
+
+# 2D LISTS
+# 2D lists are lists of lists, 
+# where each inner list represents a row or a column of data. 
+# They are useful for representing matrices, grids, or tables of information.
+
+
+numbers = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+for collection in numbers:
+    for number in collection:
+        print(number, end = " ")
+    print()
