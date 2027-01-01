@@ -172,27 +172,39 @@
 # more on dictionaries
 
 
-states = {
-    "uttar pradesh" : "lucknow",
-    "maharashtra" : "mumbai",
-    "karnataka" : "bangalore",
-    "tamil nadu" : "chennai",
-    "west bengal" : "kolkata",
-    "rajasthan" : "jaipur",
-    "gujarat" : "ahmedabad",
-    "bihar" : "patna",
-} 
+# states = {
+#     "uttar pradesh" : "lucknow",
+#     "maharashtra" : "mumbai",
+#     "karnataka" : "bangalore",
+#     "tamil nadu" : "chennai",
+#     "west bengal" : "kolkata",
+#     "rajasthan" : "jaipur",
+#     "gujarat" : "ahmedabad",
+#     "bihar" : "patna",
+# } 
 # print(dir(states))
-print(states.keys())
-print()
-print(states.values())
-print()
-print(states.items())
+# print(states.keys())
+# print()
+# print(states.values())
+# print()
+# print(states.items())
 
-print(states.get("maharashtra"))
+# print(states.get("maharashtra"))
 
-x = states.get(input("Enter the state name to get its capital: ").lower())
-if x is not None:
-    print(x)
-else :
-    print("state not found")
+# x = states.get(input("Enter the state name to get its capital: ").lower())
+# if x is not None:
+#     print(x)
+# else :
+#     print("state not found")
+
+# states.update({"delhi" : "new delhi"})
+# states.pop("bihar")
+# print(states)
+# states.popitem()
+# print(states)
+# states.clear()
+# print(states)
+
+
+
+# print(states)
