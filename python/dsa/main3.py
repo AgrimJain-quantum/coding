@@ -31,6 +31,7 @@ second_timer = int(input("Enter the countdown  time in the seconds for the secon
 
 for x in range(my_time ,0, -1):
     seconds_timer = x %  60
+    minutes = int(x/6)
     print(f"{seconds_timer} seconds")
     time.sleep(1)
     print("Time's up!")
