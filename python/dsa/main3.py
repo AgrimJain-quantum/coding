@@ -71,6 +71,7 @@ fruits.append("kiwi2")
 fruits.insert(8, "pineapple")
 fruits.remove("banana")
 fruits.pop(0)
+print(len(fruits))
 
 
 
