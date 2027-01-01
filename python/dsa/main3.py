@@ -161,3 +161,10 @@ for collection in numbers:
     for number in collection:
         print(number, end = " ")
     print()
+
+
+groceries = [
+    ["apple", "banana", "cherry"],  
+    ["milk", "bread", "eggs"],
+    ["rice", "beans", "pasta"]
+]
