@@ -139,35 +139,8 @@ while True:
         prices.append(price)
         total += price
 print("----- your shoppping cart -----")
-for item, price in items, prices:
+for item, price in zip(items, prices):
+    print(item , end = f" : ${price:.2f}\n")
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    print(item)
-print(f"total price: ${total:.2f}")        
+print(f"total price : ${total:.2f}")        
 
