@@ -204,6 +204,14 @@
 # print(states)
 # states.clear()
 # print(states)
+import random
+random.seed(10)
+print(random.random())
+
+x = random.randint(1, 100)
+print(x)
+
+
 
 
 
