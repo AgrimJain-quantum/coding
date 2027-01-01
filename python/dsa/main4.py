@@ -1,0 +1,44 @@
+# funtions = the block of code which is reusable and can be callled 
+# place () after the function name to call it
+
+# def greet_user(name):
+#     print(f"Hello, {name}! Welcome to the program.")
+
+
+# greet_user(input("Enter your name: ")) # calling the function
+
+
+
+
+# create a the airthmetic calculator using functions
+
+# def calculator(a,b, operation):
+#     if operation == "add" or operation == "+":
+#         return a + b
+#     elif operation == "subtract" or operation == "-":
+#         return a - b
+#     elif operation == "multiply" or operation == "*":
+#         return a * b
+#     elif operation == "divide" or operation == "/":
+#         if b != 0:
+#             return a / b
+#         else:
+#             return "Error: Division by zero is not allowed."
+#     else:
+#         return "Error: Invalid operation. Please choose add, subtract, multiply, or divide."
+
+# print("Welcome to the Arithmetic Calculator!")
+# num1 = float(input("Enter the first number: "))
+# num2 = float(input("Enter the second number: "))
+# operation = input("Enter the operation (add, subtract, multiply, divide): ").lower()
+
+# result = calculator(num1, num2, operation)
+# print(f"The result of {operation}ing {num1} and {num2} is: {result}")
+
+# default arguments 
+def net_price(price, tax_rate=0.05):
+    return price + (price * tax_rate)
+print(net_price(100))  # Uses default tax_rate of 0.05
+print(net_price(100, 0.1))  # Overrides default tax_rate with 0.1
+print(net_price(200))  # Uses default tax_rate of 0.05
+print(net_price(200, 0.2))  # Overrides default tax_rate with 0.2
