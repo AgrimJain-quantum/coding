@@ -100,27 +100,74 @@
 
 # print(cars["brand"]) # Access the value for the "brand" key
 
-car = { # Create a dictionary of key-value pairs
-"brand": "Ford",
-"model": "Mustang",
-"year": 1964
- }
+# car = { # Create a dictionary of key-value pairs
+# "brand": "Ford",
+# "model": "Mustang",
+# "year": 1964
+#  }
 
-x = car.keys() # A live view of the dictionary's keys
+# x = car.keys() # A live view of the dictionary's keys
 
-print(x) #before the change
+# print(x) #before the change
 
-car["color"] = "white" # Add a key; the keys view updates automatically
+# car["color"] = "white" # Add a key; the keys view updates automatically
 
-print(x) #after the change
+# print(x) #after the change
     
-y = car.items() # A live view of the dictionary's key-value pairs
-print(y) # Show the items before changing the year
-car["year"] = 2020 # Change the existing year value
-print(y) # The items view reflects the new value
+# y = car.items() # A live view of the dictionary's key-value pairs
+# print(y) # Show the items before changing the year
+# car["year"] = 2020 # Change the existing year value
+# print(y) # The items view reflects the new value
 
-car.update({"year" : "out of production"}) # Update the year using update()
-print(y) # The same live view reflects this change
+# car.update({"year" : "out of production"}) # Update the year using update()
+# print(y) # The same live view reflects this change
+
+# shopping cart program 
 
 
+items = [ ]
+prices = [ ]
+total = 0
+
+while True:
+    item = input("enter the food item (or 'q' to quit the task) :")
+    if item.lower() == "q":
+        break
+    else:
+        price = float(input(f"enter the price of {item}:  $ "))
+        items.append(item)
+        prices.append(price)
+        total += price
+print("----- your shoppping cart -----")
+for item, price in items, prices:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    print(item)
+print(f"total price: ${total:.2f}")        
 
