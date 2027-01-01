@@ -172,28 +172,46 @@
 # more on dictionaries
 
 import random
-states = {
-    "uttar pradesh" : "lucknow",
-    "maharashtra" : "mumbai",
-    "karnataka" : "bangalore",
-    "tamil nadu" : "chennai",
-    "west bengal" : "kolkata",
-    "rajasthan" : "jaipur",
-    "gujarat" : "ahmedabad",
-    "bihar" : "patna",
-} 
+# states = {
+#     "uttar pradesh" : "lucknow",
+#     "maharashtra" : "mumbai",
+#     "karnataka" : "bangalore",
+#     "tamil nadu" : "chennai",
+#     "west bengal" : "kolkata",
+#     "rajasthan" : "jaipur",
+#     "gujarat" : "ahmedabad",
+#     "bihar" : "patna",
+# } 
 
-skeys = random.sample(list(states.keys()), len(states))
-print(skeys)
+# skeys = random.sample(list(states.keys()), len(states))
+# print(skeys)
 
-rkeys = random.sample(list(states),1)
-print(rkeys)
+# rkeys = random.sample(list(states),1)
+# print(rkeys)
 
-n = random.randint(1,6)
-print(n)
+# n = random.randint(1,6)
+# print(n)
 
-options = random.choice(["rock", "paper", "scissors"])
-print(options)
+# options = random.choice(["rock", "paper", "scissors"])
+# print(options)
+
+# create a random card generator that generates a random card from a standard deck of 52 cards.
+# Each card should have a suit (hearts, diamonds, clubs, spades) and a rank (2-10, J, Q, K, A).
+
+# suits = ["hearts", "diamonds", "clubs", "spades"]
+# ranks = ["2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K", "A"]
+# color = ["red", "black"]
+# cards = [suits, ranks, color]
+
+# random_suit = random.choice(suits)
+# random_rank = random.choice(ranks)
+
+# if random_suit in ["hearts", "diamonds"]:
+#     random_color = cards[2][0]  # red
+# else:
+#     random_color = cards[2][1]  # black
+
+# print(f"Random card: {random_rank} of {random_suit} ({random_color})")
 
 
 
