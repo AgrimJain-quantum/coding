@@ -151,20 +151,48 @@
 # They are useful for representing matrices, grids, or tables of information.
 
 
-numbers = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
+# numbers = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
 
-for collection in numbers:
-    for number in collection:
-        print(number, end = " ")
-    print()
+# for collection in numbers:
+#     for number in collection:
+#         print(number, end = " ")
+#     print()
 
 
-groceries = [
-    ["apple", "banana", "cherry"],  
-    ["milk", "bread", "eggs"],
-    ["rice", "beans", "pasta"]
-]
+# groceries = [
+#     ["apple", "banana", "cherry"],  
+#     ["milk", "bread", "eggs"],
+#     ["rice", "beans", "pasta"]
+# ]
+
+# more on dictionaries
+
+
+states = {
+    "uttar pradesh" : "lucknow",
+    "maharashtra" : "mumbai",
+    "karnataka" : "bangalore",
+    "tamil nadu" : "chennai",
+    "west bengal" : "kolkata",
+    "rajasthan" : "jaipur",
+    "gujarat" : "ahmedabad",
+    "bihar" : "patna",
+} 
+# print(dir(states))
+print(states.keys())
+print()
+print(states.values())
+print()
+print(states.items())
+
+print(states.get("maharashtra"))
+
+x = states.get(input("Enter the state name to get its capital: ").lower())
+if x is not None:
+    print(x)
+else :
+    print("state not found")
