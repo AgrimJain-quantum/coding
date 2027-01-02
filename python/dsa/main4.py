@@ -130,10 +130,23 @@
 # iterable = an object / collection that can be returned its element one at a time 
 #            allowing it to be iterated over in a loop
 
-doubles = []
-for x in range (1, 11):
-    doubles.append(x*2)    
-print(doubles)
+
+
+
+# list comprehension :  a consize way to create lists in python
+ 
+# doubles = []
+# for x in range (1, 11):
+#     doubles.append(x*2)    
+# print(doubles)
+
+# doulbles2 = [ expression for value in iterable if condition]
+
+dub = [x*2 for x in range(1, 11)]
+print(dub)
+
+
+
 
 
 
