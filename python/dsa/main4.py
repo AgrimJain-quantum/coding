@@ -94,6 +94,23 @@
 
 # kwargs
 
+def print_address_function(**kwargs):
+    print(type(kwargs))
+    for value in kwargs.values():
+        print(value)
+    for key in kwargs.keys():
+        print(key)
+        
+
+print_address_function (
+    street = "296 a new prempuri",
+    city = "meerut",
+    state = "uttar pradesh",
+    country = "india")
+
+
+
+
 
 
 
