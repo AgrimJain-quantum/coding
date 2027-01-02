@@ -111,18 +111,20 @@
 def shipping_address(*args,**kwargs):
     for arg in args:
         print (arg, end = "")
-    for kwarg in kwargs:
-        print(kwargs)
+    print()
+    for value in kwargs.values():
+        print(value, end = "")
+
     
 
-shipping_address("mr", "agrim", "jain",
-                 house_no = "296 a",
-                 street_name = "new prempuri",
-                 road_name = "railway road",
-                 city = "meerut",
-                 state = "U.P.",
-                 country = "india",
-                 pincode = "250002"
+shipping_address("mr ", "agrim ", "jain ",
+                 house_no = "296 a ",
+                 street_name = "new prempuri ",
+                 road_name = "railway road ",
+                 city = "meerut ",
+                 state = "U.P. ",
+                 country = "india ",
+                 pincode = "250002 "
                  )
 
 
