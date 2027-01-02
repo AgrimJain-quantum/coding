@@ -70,7 +70,20 @@
 # helps with readability
 # order of arguments dosent matter
 
-def greet_user(name, greeting):
-    print(f"{greeting}, {name}! Welcome to the program.")
+# def greet_user(title, designation, name, lastname):
+#     print(f"{title} {designation} {name} {lastname}")
 
-greet_user(name="Alice", greeting="Hi")  # Uses keyword arguments
+# greet_user("hello","mr" ,"agrim" , "jain")
+# greet_user("hello","agrim" , "jain", "mr")
+
+
+# arbitrary arguments = these are of two types
+##  *args = allows you to pass multiple non-key arguments
+## **kwargs = allows you to pass multiple keywords arguments
+ #      * unpacking operator
+
+def add(*args):
+    print(type(args))
+    
+add(1, 2, 3)
+
