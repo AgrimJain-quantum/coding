@@ -56,12 +56,21 @@
 # print(f"the net price is: ${net_price(x,y,z)}")
 
 
-import time
+# import time
 
-def count(start, end):
-    for i in range(start, end + 1):
-        print(i)
-        time.sleep(1)  # Pause for 1 second between numbers
-    print("end of the count")
+# def count(start, end):
+#     for i in range(start, end + 1):
+#         print(i)
+#         time.sleep(1)  # Pause for 1 second between numbers
+#     print("end of the count")
     
-count(1, 10)  # Call the function to count from 1 to 10
+# count(1, 10)  # Call the function to count from 1 to 10
+
+#keyword arguments = an argument preceded by an identifier
+# helps with readability
+# order of arguments dosent matter
+
+def greet_user(name, greeting):
+    print(f"{greeting}, {name}! Welcome to the program.")
+
+greet_user(name="Alice", greeting="Hi")  # Uses keyword arguments
