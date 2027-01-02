@@ -128,7 +128,12 @@
 #                  )
 
 # iterable = an object / collection that can be returned its element one at a time 
-#            allowing 
+#            allowing it to be iterated over in a loop
+
+doubles = []
+for x in range (1, 11):
+    doubles.append(x*2)    
+print(doubles)
 
 
 
