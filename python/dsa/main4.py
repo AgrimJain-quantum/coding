@@ -84,6 +84,10 @@
 
 def add(*args):
     print(type(args))
+    total = 0
+    for arg in args:
+        total += arg
+    return total
     
-add(1, 2, 3)
+print(add(1, 2, 3))
 
