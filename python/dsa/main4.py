@@ -94,22 +94,36 @@
 
 # kwargs
 
-def print_address_function(**kwargs):
-    print(type(kwargs))
-    for value in kwargs.values():
-        print(value)
-    for key in kwargs.keys():
-        print(key)
+# def print_address_function(**kwargs):
+#     print(type(kwargs))
+#     for value in kwargs.values():
+#         print(value)
+#     for key in kwargs.keys():
+#         print(key)
         
 
-print_address_function (
-    street = "296 a new prempuri",
-    city = "meerut",
-    state = "uttar pradesh",
-    country = "india")
+# print_address_function (
+#     street = "296 a new prempuri",
+#     city = "meerut",
+#     state = "uttar pradesh",
+#     country = "india")
 
+def shipping_address(*args,**kwargs):
+    for arg in args:
+        print (arg, end = "")
+    for kwarg in kwargs:
+        print(kwargs)
+    
 
-
+shipping_address("mr", "agrim", "jain",
+                 house_no = "296 a",
+                 street_name = "new prempuri",
+                 road_name = "railway road",
+                 city = "meerut",
+                 state = "U.P.",
+                 country = "india",
+                 pincode = "250002"
+                 )
 
 
 
