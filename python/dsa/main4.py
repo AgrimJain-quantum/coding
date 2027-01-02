@@ -82,12 +82,18 @@
 ## **kwargs = allows you to pass multiple keywords arguments
  #      * unpacking operator
 
-def add(*args):
-    print(type(args))
-    total = 0
-    for arg in args:
-        total += arg
-    return total
+# def add(*args):
+#     print(type(args))
+#     total = 0
+#     for arg in args:
+#         total += arg
+#     return total
     
-print(add(1, 2, 3))
+# print(add(1, 2, 3))
+
+
+# kwargs
+
+
+
 
