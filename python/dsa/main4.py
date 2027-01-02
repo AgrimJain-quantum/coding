@@ -145,7 +145,8 @@
 dub = [x*2 for x in range(1, 11)]
 print(dub)
 
-
+triple = [x*3 for x in range(1, 11)]
+print(triple)
 
 
 
