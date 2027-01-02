@@ -36,14 +36,21 @@
 # print(f"The result of {operation}ing {num1} and {num2} is: {result}")
 
 # default arguments 
-def net_price(price, tax_rate=0.05):
-    return price + (price * tax_rate)
-print(net_price(100))  # Uses default tax_rate of 0.05
-print(net_price(100, 0.1))  # Overrides default tax_rate with 0.1
-print(net_price(200))  # Uses default tax_rate of 0.05
-print(net_price(200, 0.2))  # Overrides default tax_rate with 0.2
+# def net_price(price, tax_rate=0.05):
+#     return price + (price * tax_rate)
+# print(net_price(100))  # Uses default tax_rate of 0.05
+# print(net_price(100, 0.1))  # Overrides default tax_rate with 0.1
+# print(net_price(200))  # Uses default tax_rate of 0.05
+# print(net_price(200, 0.2))  # Overrides default tax_rate with 0.2
 
-def net_price(price, discount = 0.1, tax = 0.05):
+# def net_price(price, discount = 0.1, tax = 0.05):
+#     return price - (price * discount) + (price * tax)
+# print(net_price(100, 0.1, 0.05))  # Applies discount and tax
+# print(net_price(100, 0.2, 0.06))  # Applies different discount and tax
+
+def net_price(price, discount , tax):
     return price - (price * discount) + (price * tax)
-print(net_price(100, 0.1, 0.05))  # Applies discount and tax
-print(net_price(100, 0.2, 0.06))  # Applies different discount and tax
+x = float(input("enter the price: $"))
+y = float(input("enter the discount: $"))
+z = float(input("enter the tax: $"))
+print(f"the net price is: ${net_price(x,y,z)}")
