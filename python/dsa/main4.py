@@ -48,9 +48,20 @@
 # print(net_price(100, 0.1, 0.05))  # Applies discount and tax
 # print(net_price(100, 0.2, 0.06))  # Applies different discount and tax
 
-def net_price(price, discount , tax):
-    return price - (price * discount) + (price * tax)
-x = float(input("enter the price: $"))
-y = float(input("enter the discount: $"))
-z = float(input("enter the tax: $"))
-print(f"the net price is: ${net_price(x,y,z)}")
+# def net_price(price, discount , tax):
+#     return price - (price * discount) + (price * tax)
+# x = float(input("enter the price: $"))
+# y = float(input("enter the discount: $"))
+# z = float(input("enter the tax: $"))
+# print(f"the net price is: ${net_price(x,y,z)}")
+
+
+import time
+
+def count(start, end):
+    for i in range(start, end + 1):
+        print(i)
+        time.sleep(1)  # Pause for 1 second between numbers
+    print("end of the count")
+    
+count(1, 10)  # Call the function to count from 1 to 10
